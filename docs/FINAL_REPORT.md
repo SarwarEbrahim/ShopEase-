@@ -823,9 +823,10 @@ All commits and pull requests were made from my own GitHub account (`SarwarEbrah
 | #21 | #22 | ownership rules, audit log, lockout, password change, admin statistics, security view, CSV export |
 | #23 | #24 | admin dashboard UI, profile page |
 | #25 | #26 | groups with member permissions, group moderation |
-| #27 | next PR | README and this report |
-| next issue | next PR | `.env.example` |
-| next issue | next PR | refresh token with rotation, server-side logout, sessions list and revoke, admin user detail, 43 automated tests |
+| #27 | #28 | first README and report |
+| none | #29 | `.env.example` |
+| #30 | #31 | refresh token with rotation, server-side logout, sessions list and revoke, admin user detail, 43 automated tests |
+| #32 | #33 | README and report in the course template |
 
 *Table 29: issues and pull requests.*
 
@@ -839,6 +840,7 @@ All commits and pull requests were made from my own GitHub account (`SarwarEbrah
 - The admin sees one user's sessions but can only sign out all of them, not one by one.
 - The automated tests cover the API on SQLite; there are no frontend tests, and the live PostgreSQL database was checked by hand only.
 - A free Supabase project can pause when unused; the first request after a long pause can fail until the project is restored.
+- The event filter of the activity log lists the older event types only; `token_refresh`, `refresh_reuse` and `session_revoke` appear in the list and can be found with the search box, but are not in the filter drop-down.
 - Access tokens issued before the final deployment have no session id and are rejected, so users had to log in again once.
 - `PASSWORD_PEPPER` cannot be changed without invalidating all passwords.
 
